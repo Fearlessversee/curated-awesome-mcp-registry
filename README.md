@@ -16,6 +16,8 @@
 - **PostgreSQL / MySQL MCP**: Read schemas, execute sanitized queries, and analyze explain plans.
 - **Git & GitHub MCP**: Autonomous repository inspections, PR reviews, and issue triage.
 
+- **[SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp)**: Free, no-registration model and documentation discovery for a privacy-focused AI router, including uncensored models and abliterated routes.
+
 ### 🌐 Web & Browser Automation
 - **SpectraBrowser MCP**: Stealth Chromium CDP automation with autonomous DOM navigation.
 - **InfinityScrape MCP**: High-throughput distributed web intelligence scraper.
