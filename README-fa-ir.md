@@ -2,6 +2,7 @@
 
 # سرورهای MCP عالی [![عالی](https://awesome.re/badge.svg)](https://awesome.re)
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI, GitHub Action, and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.
 [![ไทย](https://img.shields.io/badge/Thai-Click-blue)](README-th.md)
 [![English](https://img.shields.io/badge/English-Click-yellow)](README.md)
 [![繁體中文](https://img.shields.io/badge/繁體中文-點擊查看-orange)](README-zh_TW.md)
