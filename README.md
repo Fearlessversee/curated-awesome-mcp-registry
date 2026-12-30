@@ -22,6 +22,7 @@
 
 ### 🧠 Corporate OSINT & Intelligence
 - **AI Researcher MCP**: Deep company dossier compilation and executive leadership research.
+- **[Altworthy](https://github.com/robertkeus/altworthy-mcp)**: Check who owns a software product and compare alternatives to Big Tech apps using dated sources.
 
 ### 🛡️ Systems & Security
 - **Phantom Fortress MCP**: Kernel-level cyber telemetry inspection and threat analysis.
